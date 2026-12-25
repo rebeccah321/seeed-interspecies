@@ -2,6 +2,7 @@
 export const PAPERS = [
   {
     slug: 'solar-bird-calls', topic: 'acoustics', basis: 'full',
+    species: ['birds'],
     title: "A Solar-Powered TinyML Node for Multi-Species Bird Call Classification over LoRaWAN",
     authors: ["Bert Pyck", "Jona Cappelle", "Lieven De Strycker", "Liesbet Van der Perre"],
     venue: "arXiv", date: '2026-12-16', url: 'https://arxiv.org/abs/2612.26533',
@@ -29,6 +30,9 @@ export const PAPERS = [
   },
   {
     slug: 'zero-shot-behaviour', topic: 'vision', basis: 'full',
+    species: ['mammals', 'deer', 'multispecies'],
+    speciesExamples: { zh: '狍、马鹿', en: 'Roe deer, red deer' },
+    resource: { url: 'https://hal.science/hal-05093147/document#page=11', zh: '查看图 4 的动物活动曲线', en: 'See activity patterns in Figure 4' },
     title: "Zero-shot animal behaviour classification with vision-language foundation models",
     authors: ["Gaspard Dussert", "Vincent Miele", "Colin Van Reeth", "Anne Delestrade", "Stéphane Dray", "Simon Chamaillé‐Jammes"],
     venue: "Methods in Ecology and Evolution", date: '2025-05-20', url: 'https://doi.org/10.1111/2041-210x.70059',
@@ -56,6 +60,7 @@ export const PAPERS = [
   },
   {
     slug: 'wildclip', topic: 'vision', basis: 'partial',
+    species: ['mammals', 'multispecies'],
     title: "WildCLIP: Scene and Animal Attribute Retrieval from Camera Trap Data with Domain-Adapted Vision-Language Models",
     authors: ["Valentin Gabeff", "Marc Rußwurm", "Devis Tuia", "Alexander Mathis"],
     venue: "International Journal of Computer Vision", date: '2024-04-24', url: 'https://doi.org/10.1007/s11263-024-02026-6',
@@ -84,6 +89,7 @@ export const PAPERS = [
   },
   {
     slug: 'wildmatch', topic: 'vision', basis: 'abstract',
+    species: ['multispecies'],
     title: "Multimodal Foundation Models for Zero-shot Animal Species Recognition in Camera Trap Images",
     authors: ["Zalan Fabian", "Zhongqi Miao", "Chunyuan Li", "Yuanhan Zhang", "Ziwei Liu", "Andrés Hernández", "Andrés Montes-Rojas", "Rafael Escucha", "Laura Siabatto", "Andrés Link", "Pablo Arbeláez", "Rahul Dodhia", "Juan Lavista Ferres"],
     venue: "arXiv", date: '2023-11-02', url: 'https://arxiv.org/abs/2311.01064',
@@ -111,6 +117,7 @@ export const PAPERS = [
   },
   {
     slug: 'mammalnet', topic: 'datasets', basis: 'abstract',
+    species: ['mammals'],
     title: "MammalNet: A Large-scale Video Benchmark for Mammal Recognition and Behavior Understanding",
     authors: ["Jun Chen", "Ming Hu", "Darren J. Coker", "Michael L. Berumen", "Blair Costelloe", "Sara Beery", "Anna Rohrbach", "Mohamed Elhoseiny"],
     venue: "arXiv", date: '2023-06-01', url: 'https://arxiv.org/abs/2306.00576',
@@ -138,6 +145,9 @@ export const PAPERS = [
   },
   {
     slug: 'animal-kingdom', topic: 'datasets', basis: 'partial',
+    species: ['cats-dogs', 'birds', 'mammals', 'deer', 'primates', 'fish', 'insects', 'multispecies'],
+    speciesExamples: { zh: '狗、驯鹿、狒狒、鸟类、鱼类、昆虫', en: 'Dogs, reindeer, baboons, birds, fish, insects' },
+    resource: { url: 'https://github.com/sutdcv/Animal-Kingdom/tree/master/Animal_Kingdom/pose_estimation/annotation/ak_P3_mammal', zh: '查看哺乳动物姿态标注', en: 'View mammal pose annotations' },
     title: "Animal Kingdom: A Large and Diverse Dataset for Animal Behavior Understanding",
     authors: ["Xun Long Ng", "Kian Eng Ong", "Qichen Zheng", "Yun Ni", "Si Yong Yeo", "Jun Liu"],
     venue: "IEEE/CVF CVPR", date: '2022-06', url: 'https://doi.org/10.1109/CVPR52688.2022.01844',
@@ -165,6 +175,8 @@ export const PAPERS = [
   },
   {
     slug: 'lote-animal', topic: 'datasets', basis: 'partial',
+    species: ['mammals', 'deer', 'primates'],
+    speciesExamples: { zh: '毛冠鹿、水鹿、藏酋猴、川金丝猴、大熊猫、小熊猫、野猪', en: 'Tufted deer, sambar, Tibetan macaque, golden snub-nosed monkey, giant panda, red panda, wild boar' },
     title: "LoTE-Animal: A Long Time-span Dataset for Endangered Animal Behavior Understanding",
     authors: ["Dan Liu", "Jin Hou", "Shaoli Huang", "Jing Liu", "Yuxin He", "Bochuan Zheng", "Jifeng Ning", "Jindong Zhang"],
     venue: "IEEE/CVF ICCV", date: '2023-10', url: 'https://doi.org/10.1109/ICCV51070.2023.01836',
@@ -193,6 +205,8 @@ export const PAPERS = [
   },
   {
     slug: 'swift-maroon', topic: 'datasets', basis: 'partial',
+    species: ['mammals', 'deer'],
+    speciesExamples: { zh: '马鹿、黇鹿、狍子', en: 'Red deer, fallow deer, roe deer' },
     title: "Action Detection for Wildlife Monitoring with Camera Traps Based on Segmentation with Filtering of Tracklets (SWIFT) and Mask-Guided Action Recognition (MAROON)",
     authors: ["Frank Schindler", "Volker Steinhage", "Suzanne T. S. van Beeck Calkoen", "Marco Heurich"],
     venue: "Applied Sciences", date: '2024-01-06', url: 'https://doi.org/10.3390/app14020514',
@@ -220,6 +234,8 @@ export const PAPERS = [
   },
   {
     slug: 'infrared-wildlife', topic: 'datasets', basis: 'abstract',
+    species: ['mammals', 'deer'],
+    speciesExamples: { zh: '鹿、野猪、狐狸、野兔', en: 'Deer, wild boar, foxes, hares' },
     title: "Identification of animals and recognition of their actions in wildlife videos using deep learning techniques",
     authors: ["Frank Schindler", "Volker Steinhage"],
     venue: "Ecological Informatics", date: '2021-03', url: 'https://doi.org/10.1016/j.ecoinf.2021.101215',
@@ -247,6 +263,7 @@ export const PAPERS = [
   },
   {
     slug: 'confidence-calibration', topic: 'validation', basis: 'abstract',
+    species: ['multispecies'],
     title: "Being confident in confidence scores: calibration in deep learning models for camera trap image sequences",
     authors: ["Gaspard Dussert", "Simon Chamaillé‐Jammes", "Stéphane Dray", "Vincent Miele"],
     venue: "Remote Sensing in Ecology and Conservation", date: '2024-06-16', url: 'https://doi.org/10.1002/rse2.412',
@@ -274,6 +291,8 @@ export const PAPERS = [
   },
   {
     slug: 'ecological-inference', topic: 'validation', basis: 'partial',
+    species: ['birds', 'mammals', 'primates', 'multispecies'],
+    speciesExamples: { zh: '黑猩猩、大猩猩', en: 'Chimpanzees, gorillas' },
     title: "Robust ecological analysis of camera trap data labelled by a machine learning model",
     authors: ["Robin C. Whytock", "Jędrzej Świeżewski", "Joeri A. Zwerts", "Tadeusz Bara‐Słupski", "Aurélie Flore Koumba Pambo", "Marek Rogala", "Laila Bahaa‐el‐din", "Kelly Boekee", "Stephanie Brittain", "Anabelle W. Cardoso", "Philipp Henschel", "David Lehmann", "Brice Momboua", "Cisquet Kiebou Opepa", "Christopher Orbell", "Ross T. Pitman", "Hugh S. Robinson", "Katharine A. Abernethy"],
     venue: "Methods in Ecology and Evolution", date: '2021-03-10', url: 'https://doi.org/10.1111/2041-210X.13576',
@@ -300,7 +319,10 @@ export const PAPERS = [
     },
   },
   {
-    slug: 'deepfaune', topic: 'validation', basis: 'abstract',
+    slug: 'deepfaune', topic: 'validation', basis: 'partial',
+    species: ['cats-dogs', 'birds', 'mammals', 'deer'],
+    speciesExamples: { zh: '猫、狗、鸟类、马鹿、狍', en: 'Cats, dogs, birds, red deer, roe deer' },
+    resource: { url: 'https://hal.science/hal-04278674/document#page=11', zh: '查看表 1 的动物类别与识别结果', en: 'See animal classes and results in Table 1' },
     title: "The DeepFaune initiative: a collaborative effort towards the automatic identification of European fauna in camera trap images",
     authors: ["Noa Rigoudy", "Gaspard Dussert", "Abdelbaki Benyoub", "Aurélien Besnard", "Carole Birck", "Jérome Boyer", "Yoann Bollet", "Yoann Bunz", "Gérard Caussimont", "Elias Chetouane", "Jules Chiffard Carriburu", "Pierre Cornette", "Anne Delestrade", "Nina De Backer", "Lucie Dispan", "Maden Le Barh", "Jeanne Duhayer", "Jean-François Elder", "Jean-Baptiste Fanjul", "Jocelyn Fonderflick", "Nicolas Froustey", "Mathieu Garel", "William Gaudry", "Agathe Gérard", "Olivier Gimenez", "Arzhela Hemery", "Audrey Hemon", "Jean-Michel Jullien", "Daniel Knitter", "Isabelle Malafosse", "Mircea Marginean", "Louise Ménard", "Alice Ouvrier", "Gwennaelle Pariset", "Vincent Prunet", "Julien Rabault", "Malory Randon", "Yann Raulet", "Antoine Régnier", "Romain Ribière", "Jean-Claude Ricci", "Sandrine Ruette", "Yann Schneylin", "Jérôme Sentilles", "Nathalie Siefert", "Bethany Smith", "Guillaume Terpereau", "Pierrick Touchet", "Wilfried Thuiller", "Antonio Uzal", "Valentin Vautrain", "Ruppert Vimal", "Julian Weber", "Bruno Spataro", "Vincent Miele", "Simon Chamaillé-Jammes"],
     venue: "European Journal of Wildlife Research", date: '2023-10-20', url: 'https://doi.org/10.1007/s10344-023-01742-7',
@@ -328,6 +350,7 @@ export const PAPERS = [
   },
   {
     slug: 'megadetector', topic: 'validation', basis: 'partial',
+    species: ['multispecies'],
     title: "Automated visitor and wildlife monitoring with camera traps and machine learning",
     authors: ["Veronika Mitterwallner", "Anne Peters", "Hendrik Edelhoff", "Gregor Mathes", "Hien Nguyen", "Wibke Peters", "Marco Heurich", "Manuel J. Steinbauer"],
     venue: "Remote Sensing in Ecology and Conservation", date: '2023-08-30', url: 'https://doi.org/10.1002/rse2.367',
@@ -355,6 +378,7 @@ export const PAPERS = [
   },
   {
     slug: 'vision-language-introduction', topic: 'models', basis: 'abstract',
+    species: ['general'],
     title: "An Introduction to Vision-Language Modeling",
     authors: ["Florian Bordes", "Richard Yuanzhe Pang", "Anurag Ajay", "Alexander C. Li", "Adrien Bardes", "Suzanne Petryk", "Oscar Mañas", "Zhiqiu Lin", "Anas Mahmoud", "Bargav Jayaraman", "Mark Ibrahim", "Melissa Hall", "Yunyang Xiong", "Jonathan Lebensold", "Candace Ross", "Srihari Jayakumar", "Chuan Guo", "Diane Bouchacourt", "Haider Al-Tahan", "Karthik Padthe", "Vasu Sharma", "Hu Xu", "Xiaoqing Ellen Tan", "Megan Richards", "Samuel Lavoie", "Pietro Astolfi", "Reyhane Askari Hemmat", "Jun Chen", "Kushal Tirumala", "Rim Assouel", "Mazda Moayeri", "Arjang Talattof", "Kamalika Chaudhuri", "Zechun Liu", "Xilun Chen", "Quentin Garrido", "Karen Ullrich", "Aishwarya Agrawal", "Kate Saenko", "Asli Celikyilmaz", "Vikas Chandra"],
     venue: "arXiv", date: '2024-05-27', url: 'https://arxiv.org/abs/2405.17247',
@@ -382,6 +406,7 @@ export const PAPERS = [
   },
   {
     slug: 'clip', topic: 'models', basis: 'abstract',
+    species: ['general'],
     title: "Learning Transferable Visual Models From Natural Language Supervision",
     authors: ["Alec Radford", "Jong Wook Kim", "Chris Hallacy", "Aditya Ramesh", "Gabriel Goh", "Sandhini Agarwal", "Girish Sastry", "Amanda Askell", "Pamela Mishkin", "Jack Clark", "Gretchen Krueger", "Ilya Sutskever"],
     venue: "arXiv", date: '2021-02-26', url: 'https://arxiv.org/abs/2103.00020',
@@ -409,6 +434,7 @@ export const PAPERS = [
   },
   {
     slug: 'siglip', topic: 'models', basis: 'partial',
+    species: ['general'],
     title: "Sigmoid Loss for Language Image Pre-Training",
     authors: ["Xiaohua Zhai", "Basil Mustafa", "Alexander Kolesnikov", "Lucas Beyer"],
     venue: "arXiv", date: '2023-03-27', url: 'https://arxiv.org/abs/2303.15343',
@@ -436,6 +462,7 @@ export const PAPERS = [
   },
   {
     slug: 'cogvlm', topic: 'models', basis: 'abstract',
+    species: ['general'],
     title: "CogVLM: Visual Expert for Pretrained Language Models",
     authors: ["Weihan Wang", "Qingsong Lv", "Wenmeng Yu", "Wenyi Hong", "Ji Qi", "Yan Wang", "Junhui Ji", "Zhuoyi Yang", "Lei Zhao", "Xixuan Song", "Jiazheng Xu", "Bin Xu", "Juanzi Li", "Yuxiao Dong", "Ming Ding", "Jie Tang"],
     venue: "arXiv", date: '2023-11-06', url: 'https://arxiv.org/abs/2311.03079',
@@ -463,6 +490,7 @@ export const PAPERS = [
   },
   {
     slug: 'paligemma', topic: 'models', basis: 'abstract',
+    species: ['general'],
     title: "PaliGemma: A versatile 3B VLM for transfer",
     authors: ["Lucas Beyer", "Andreas Steiner", "André Susano Pinto", "Alexander Kolesnikov", "Xiao Wang", "Daniel Salz", "Maxim Neumann", "Ibrahim Alabdulmohsin", "Michael Tschannen", "Emanuele Bugliarello", "Thomas Unterthiner", "Daniel Keysers", "Skanda Koppula", "Fangyu Liu", "Adam Grycner", "Alexey Gritsenko", "Neil Houlsby", "Manoj Kumar", "Keran Rong", "Julian Eisenschlos", "Rishabh Kabra", "Matthias Bauer", "Matko Bošnjak", "Xi Chen", "Matthias Minderer", "Paul Voigtlaender", "Ioana Bica", "Ivana Balazevic", "Joan Puigcerver", "Pinelopi Papalampidi", "Olivier Henaff", "Xi Xiong", "Radu Soricut", "Jeremiah Harmsen", "Xiaohua Zhai"],
     venue: "arXiv", date: '2024-07-10', url: 'https://arxiv.org/abs/2407.07726',
@@ -490,6 +518,7 @@ export const PAPERS = [
   },
   {
     slug: 'mobilevlm-v2', topic: 'models', basis: 'abstract',
+    species: ['general'],
     title: "MobileVLM V2: Faster and Stronger Baseline for Vision Language Model",
     authors: ["Xiangxiang Chu", "Limeng Qiao", "Xinyu Zhang", "Shuang Xu", "Fei Wei", "Yang Yang", "Xiaofei Sun", "Yiming Hu", "Xinyang Lin", "Bo Zhang", "Chunhua Shen"],
     venue: "arXiv", date: '2024-02-06', url: 'https://arxiv.org/abs/2402.03766',
@@ -518,6 +547,7 @@ export const PAPERS = [
   },
   {
     slug: 'openflamingo', topic: 'models', basis: 'abstract',
+    species: ['general'],
     title: "OpenFlamingo: An Open-Source Framework for Training Large Autoregressive Vision-Language Models",
     authors: ["Anas Awadalla", "Irena Gao", "Josh Gardner", "Jack Hessel", "Yusuf Hanafy", "Wanrong Zhu", "Kalyani Marathe", "Yonatan Bitton", "Samir Gadre", "Shiori Sagawa", "Jenia Jitsev", "Simon Kornblith", "Pang Wei Koh", "Gabriel Ilharco", "Mitchell Wortsman", "Ludwig Schmidt"],
     venue: "arXiv", date: '2023-08-02', url: 'https://arxiv.org/abs/2308.01390',
@@ -545,6 +575,7 @@ export const PAPERS = [
   },
   {
     slug: 'segment-anything', topic: 'models', basis: 'abstract',
+    species: ['general'],
     title: "Segment Anything",
     authors: ["Alexander Kirillov", "Eric Mintun", "Nikhila Ravi", "Hanzi Mao", "Chloe Rolland", "Laura Gustafson", "Tete Xiao", "Spencer Whitehead", "Alexander C. Berg", "Wan-Yen Lo", "Piotr Dollár", "Ross Girshick"],
     venue: "arXiv", date: '2023-04-05', url: 'https://arxiv.org/abs/2304.02643',
@@ -572,6 +603,7 @@ export const PAPERS = [
   },
   {
     slug: 'llava-1-5', topic: 'models', basis: 'abstract',
+    species: ['general'],
     title: "Improved Baselines with Visual Instruction Tuning",
     authors: ["Haotian Liu", "Chunyuan Li", "Yuheng Li", "Yong Jae Lee"],
     venue: "arXiv", date: '2023-10-05', url: 'https://arxiv.org/abs/2310.03744',
