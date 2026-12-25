@@ -3,6 +3,7 @@ import { themeForScene } from '../data/themes.js';
 import { Picture } from 'astro:assets';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import StageLinks from '../components/StageLinks.astro';
+import AudiencePaths from '../components/AudiencePaths.astro';
 import Spotlight from '../components/community/Spotlight.astro';
 import { TOPICS } from '../data/community.js';
 import { APPLICATIONS } from '../data/applications.js';
@@ -49,7 +50,7 @@ const moreNews = selectHomeNews(keynoteSource ? TECHSMITH_KEYNOTE.posterImgKey :
     }}
     actions={[
       { href: href('/join/?type=early'), en: 'Apply for hardware', zh: '申请硬件试用', primary: true, cta: 'home_early' },
-      { href: href('/docs/'), en: 'Start learning', zh: '快速上手', cta: 'home_docs' },
+      { href: href('/docs/quick-start/'), en: 'Quick start', zh: '快速上手', cta: 'home_quick_start' },
     ]}
   >
     <StageLinks slot="pathways" />
@@ -259,4 +260,5 @@ const moreNews = selectHomeNews(keynoteSource ? TECHSMITH_KEYNOTE.posterImgKey :
       </section>
     </div>
   </div>
+  <AudiencePaths />
 </BaseLayout>
